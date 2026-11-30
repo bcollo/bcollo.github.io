@@ -52,6 +52,22 @@
    {
     "slug": "mcdonalds-royaume-uni-harcelement-ehrc-bbc-leigh-day",
     "label": "Le harcèlement chez McDonald's au Royaume-Uni"
+   },
+   {
+    "slug": "mcdonalds-joburgers-afrique-du-sud-marque-notoire-1996",
+    "label": "La marque McDonald's protégée en Afrique du Sud"
+   },
+   {
+    "slug": "dernier-hamburger-mcdonalds-islande-2009",
+    "label": "Le dernier hamburger d'Islande"
+   },
+   {
+    "slug": "loi-macron-2015-reseaux-distribution-franchise-l341-1",
+    "label": "La loi Macron et la sortie d'un réseau"
+   },
+   {
+    "slug": "mcdonalds-rome-piazza-di-spagna-1986-slow-food",
+    "label": "Le McDonald's de la place d'Espagne à Rome"
    }
   ],
   "pieces": [
@@ -240,6 +256,10 @@
    {
     "slug": "hamburger-university-mcdonalds-1961-fred-turner-formation",
     "label": "La Hamburger University"
+   },
+   {
+    "slug": "loi-macron-2015-reseaux-distribution-franchise-l341-1",
+    "label": "La loi Macron et la sortie d'un réseau"
    }
   ],
   "pieces": [
@@ -294,6 +314,10 @@
    {
     "slug": "mcdonalds-millau-1999-jose-bove-proces-roquefort",
     "label": "José Bové et le McDonald's de Millau"
+   },
+   {
+    "slug": "loi-macron-2015-reseaux-distribution-franchise-l341-1",
+    "label": "La loi Macron et la sortie d'un réseau"
    }
   ],
   "pieces": [
@@ -316,6 +340,10 @@
    {
     "slug": "mcdonalds-millau-1999-jose-bove-proces-roquefort",
     "label": "José Bové et le McDonald's de Millau"
+   },
+   {
+    "slug": "loi-macron-2015-reseaux-distribution-franchise-l341-1",
+    "label": "La loi Macron et la sortie d'un réseau"
    }
   ],
   "pieces": [
@@ -374,6 +402,10 @@
    {
     "slug": "prefixe-mc-litiges-marques-mccurry-mcsleep-macjoy",
     "label": "À qui appartient le préfixe « Mc » ?"
+   },
+   {
+    "slug": "mcdonalds-joburgers-afrique-du-sud-marque-notoire-1996",
+    "label": "La marque McDonald's protégée en Afrique du Sud"
    }
   ],
   "pieces": []
@@ -546,6 +578,10 @@
    {
     "slug": "prefixe-mc-litiges-marques-mccurry-mcsleep-macjoy",
     "label": "À qui appartient le préfixe « Mc » ?"
+   },
+   {
+    "slug": "mcdonalds-joburgers-afrique-du-sud-marque-notoire-1996",
+    "label": "La marque McDonald's protégée en Afrique du Sud"
    }
   ],
   "pieces": []
@@ -632,6 +668,18 @@
    {
     "slug": "mcdonalds-russie-2022-retrait-vente-govor-vkousno-i-totchka",
     "label": "Le retrait de Russie en 2022"
+   },
+   {
+    "slug": "mcdonalds-joburgers-afrique-du-sud-marque-notoire-1996",
+    "label": "La marque McDonald's protégée en Afrique du Sud"
+   },
+   {
+    "slug": "dernier-hamburger-mcdonalds-islande-2009",
+    "label": "Le dernier hamburger d'Islande"
+   },
+   {
+    "slug": "husi-food-shanghai-osi-viande-perimee-mcdonalds-chine-2014",
+    "label": "Le scandale Husi en Chine"
    }
   ],
   "pieces": []
